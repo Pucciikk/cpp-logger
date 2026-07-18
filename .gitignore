@@ -1,0 +1,5 @@
+*.o
+*.so
+logapp
+*.log
+.DS_Store
